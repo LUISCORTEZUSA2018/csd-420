@@ -1,0 +1,38 @@
+
+/*
+ * Luis Leonardo Cortez Velez
+ * Course: CSD420 - Advanced Java Programming
+ * Assignment: Module 7.2 - JavaFX CSS
+ * Date: November 28, 2026
+ *
+ * Description:
+ * External JavaFX stylesheet defining reusable
+ * white-circle styling, red and green IDs,
+ * and a black rectangular outline.
+ */
+
+/* White fill with a black outline */
+.white-circle {
+    -fx-fill: white;
+    -fx-stroke: black;
+    -fx-stroke-width: 1;
+}
+
+/* Red circle identified by its unique ID */
+#red-circle {
+    -fx-fill: red;
+    -fx-stroke: transparent;
+}
+
+/* Green circle identified by its unique ID */
+#green-circle {
+    -fx-fill: green;
+    -fx-stroke: transparent;
+}
+
+/* Tall rectangular outline */
+.black-border {
+    -fx-fill: transparent;
+    -fx-stroke: black;
+    -fx-stroke-width: 5;
+}
