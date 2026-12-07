@@ -218,3 +218,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+/module-5/CSD420_Module5/nbproject/
+
+# Java and Apache NetBeans
+*.class
+*.log
+**/nbproject/private/
+**/build/
+**/dist/
+**/target/
+
+# Local database configuration
+.env
+.env.*
+*.properties.local
